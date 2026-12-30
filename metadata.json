@@ -1,0 +1,6 @@
+{
+  "name": "Adinath Travels",
+  "description": "24/7 travel and pilgrimage coordination service opposite 20 Panthi Kothi Gate in Shikharji, Madhuban, Giridih, Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
